@@ -122,7 +122,6 @@ In an environment that has already been seeded for experience, major manufacturi
 - **FMEA** (FMEA register)
 - **LIMS** (SENAITE)
 - **Energy management EMS** (OpenEMS Edge)
-- **Demo-JQHC** (Jinqiao welding-consumables data platform / workbench)
 
 In **Business Systems**, create a session, select the relevant system, and query; write capabilities require confirmation before they run.
 
