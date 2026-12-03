@@ -1,28 +1,29 @@
 # LATTICE（晶格）
 
-**LATTICE（晶格）是智能组织的智能工作平台。** 它连接企业现有系统、数据、知识和业务能力，让人和数字员工都能够基于企业真实资源开展工作。
+**LATTICE（晶格）是智能组织的智能工作平台：** 连接企业系统、数据、知识与业务能力。
 
-本仓库是晶格的公开介绍与文档门面，**不包含**产品商业源码，也不提供源码安装或自助部署包。
+本仓库是晶格的公开介绍与文档门面，**不包含**产品商业源码，也不提供源码安装或自助部署包。这不是开源项目。
 
-与 [FORGE（智铸）](https://github.com/3TDL/forge) 协同，构建能够组织、管理、协作并持续完成实际工作的企业智能组织：**FORGE 管组织，LATTICE 管工作能力。** 统一桌面客户端见 [desktop](https://github.com/3TDL/desktop)。
+与 [FORGE（智铸）](https://github.com/3TDL/forge) 一起，构成企业智能组织：**FORGE 管组织，LATTICE 管工作能力。** 统一桌面客户端「3TDL」一次登录即可进入两个产品，见 [desktop](https://github.com/3TDL/desktop)。
 
 ## 晶格做什么
 
-在智能组织里，人与数字员工都要办事，而不能只在对话里空转。晶格把企业已经拥有的系统、数据、知识和业务能力接进来、治理好，成为双方开展工作的共同工作平台。
+智能组织的智能工作平台：连接企业系统、数据、知识与业务能力，支撑探讨、办事、写稿、分发、例行与研判简报；材料柜与场景供给让知识与能力越用越强；智能工厂对标可落地——一次接入、统一治理、全员按权限共用，支持私有化与工业本地部署。
 
-它不是普通 OA，也不是又一个办公套件或聊天窗口：不替代 ERP、MES、OA 等业务系统，而是连接这些已有资源，让工作在企业真实环境中发生、被记录、被复用。
+晶格不是普通 OA，也不是又一个办公套件或聊天窗口。它不替代 ERP、MES、OA，而是连接这些已有资源，形成可理解、可调用、可验证的工作能力。
 
-## 工作能力（概览）
+把数字岗位、数字员工与数字团队构建和运营起来，由 [FORGE（智铸）](https://github.com/3TDL/forge) 负责。晶格提供这些组织成员开展工作时所依赖的工作能力。
 
-以下能力服务于「基于企业真实资源开展工作」，供人和数字员工共同使用：
+## 能力要点
 
-- **连接现有系统与业务能力**：经适配将企业与工业系统以及开放接口，纳入可治理的业务能力；调用可按权限进行，写入类动作需经确认。
-- **连接数据与知识**：接入企业资料与知识，使结论可引用、可追溯；讨论、文稿、分发与分享可以在工作过程中沉淀，供后续复用。
-- **开展实际工作**：统一工作入口汇集待办与日常安排；支持探讨、写稿、例行事项、研判简报与成果分发（如邮件与企业协作渠道）。
-- **按场景使用与复用**：将已审定的取数、分析与办事方式沉淀为可复用的场景与技能；在制造等场景中，也可支撑智能工厂等对标与评估工作。
-- **进入其他工作环境**：在开通范围内，相关工作能力可被门户、OA 或 Agent 调用，而不是把人锁在单一界面里。
+- **一次接入，全员按权限共用**：系统接一次、能力审一次，办事、技能、业务工具箱与场景按权限复用。
+- **从回答问题到受控完成工作**：在已授权动作中执行并留痕；写入类操作经确认门闩，真人掌握关键决策权。
+- **知识与场景越用越强**：讨论、文稿、发出与分享持续入柜；场景供给把口径审定后的取数与分析固化为可复用场景与技能。
+- **智能工厂与工业系统可落地**：经适配包与连接中心接入 MES、ERP、PLM、CRM、PLC、SCADA、IoT、LIMS、EMS 等系统；智能场景、能力、数据与成效按指标组织，支撑对标自评与申报草稿。
 
-组织如何被构建和运营——数字岗位、数字员工与数字团队——由 [FORGE（智铸）](https://github.com/3TDL/forge) 负责。晶格提供这些组织成员开展工作时所依赖的工作能力。
+官网所列能力范围：工作门户 · 研判简报 · 业务系统 · 企业资料 · 材料柜 · 成果分发 · 探讨 · 写稿 · 例行事项 · 知识网络 · 小组 · 岗位广场 · 场景供给 · 智能工厂 · 连接中心 · 资产接入 · 系统治理。
+
+统一认证与角色权限 · 写前确认与全程审计 · 按功能点计量的能量中心 · 私有化 / 专属部署可选。
 
 ## 把企业业务系统接到「能用」（以 ERP 为例）
 
@@ -35,35 +36,18 @@
 
 业务系统权限默认开启。连接中心用于把企业文件源同步进材料柜，不用于直连业务接口。
 
-## 内置制造业系统接入，供体验
-
-在已灌装、可供体验的环境中，系统内置制造业主要系统接入，便于直接体验「基于企业真实资源形态开展工作」。下列名称来自《产品功能手册》的实测说明、服务列表与附录 D「制造企业系统接入全景」（1.61），以及《系统初始数据基线》中的制造演示栈与适配包；它们是演示用业务系统与演示数据，不是客户生产环境，也不表示已内置用友、金蝶、SAP 等厂商套件。
-
-- **综合ERP**（Odoo 19）：CRM、销售、采购、库存、生产、PLM、设备维修、质量
-- **MES**（OpenMES）
-- **PLC**（OpenPLC Runtime）
-- **SCADA**（FUXA）
-- **IOT**（ThingsBoard）
-- **RELIAFY可靠性**（Reliafy）
-- **维保系统**（Perdura）
-- **FMEA**（FMEA 台账）
-- **LIMS**（SENAITE）
-- **能源管理EMS**（OpenEMS Edge）
-
-体验时，在 **业务系统** 中新建会话并勾选相应系统即可查询；写入类能力调用前需确认。
-
 ## 私有化部署与源码备案
 
-支持私有化部署，以保障客户安全。产品资料与官网写明：提供公有云、混合云独立业务主机、全栈独立专享托管、工业本地/内网私有化等交付模式；私有化部署下，业务数据可完全留在客户自有环境。
+支持私有化部署。官网写明的交付模式包括：公有云 + 机构准入密钥、混合云独立业务主机、全栈独立专享托管、工业本地 / 内网私有化。私有化部署下，业务数据可完全留在客户自有环境。
 
-企业私有化交付可按约定办理源码备案，以保障客户安全。源码备案不是开源，也不会把商业源码放到公开 GitHub。本仓库是介绍与文档门面，**不包含**产品商业源码。
+企业私有化交付可按约定办理源码备案，以保障客户安全。**源码备案不是开源**，也不会把商业源码放到公开 GitHub。本仓库是介绍与文档门面，**不包含**产品商业源码。
 
 ## 如何体验
 
-- 官网：[https://www.3tdl.cn/](https://www.3tdl.cn/)
-- 在线工作台：[https://lattice.3tdl.top](https://lattice.3tdl.top)
-- 桌面客户端「3TDL」：一次登录可进入晶格与智铸。可从 [GitHub Releases](https://github.com/3TDL/desktop/releases)、[官网](https://www.3tdl.cn/) 或 [https://dl.3tdl.top](https://dl.3tdl.top) 下载 `.dmg` 与 `.exe`（当前版本 1.0.13；支持 macOS Apple silicon 与 Windows x64）。客户端自动更新仍走官方下载服务 `https://dl.3tdl.top`，不以 GitHub Releases 作为自动更新源。公开分发需要代码签名与 macOS 公证；若尚未完成签名，首次打开可能被系统拦截，请以当时官网或 Release 说明为准。说明见 [desktop](https://github.com/3TDL/desktop)。
-- 联系：微信 `T3DLVision`
+- 官网：[https://www.3tdl.cn/products/#lattice](https://www.3tdl.cn/products/#lattice)（English：[https://www.3tdl.cn/en/products/#lattice](https://www.3tdl.cn/en/products/#lattice)）
+- 在线工作台：[https://lattice.3tdl.top](https://lattice.3tdl.top)（自助，无需填表）
+- 桌面客户端「3TDL」：一次登录可进入晶格与智铸。当前版本 **1.0.13**（macOS Apple 芯片 `.dmg`，Windows x64 便携版 `.exe`）。可从 [GitHub Release v1.0.13](https://github.com/3TDL/desktop/releases/tag/v1.0.13) 或官方源 [https://dl.3tdl.top](https://dl.3tdl.top) 下载。安装后，自动更新仍走官方源 `https://dl.3tdl.top`。当前构建尚未完成代码签名与 macOS 公证。说明见 [desktop](https://github.com/3TDL/desktop)。
+- 联系：见[官网联系页](https://www.3tdl.cn/contact/)；微信 `T3DLVision`
 
 如需私有化部署、源码备案或商务沟通，请通过官网或微信联系。
 
@@ -72,31 +56,40 @@
 - [FORGE（智铸）](https://github.com/3TDL/forge) — 智能组织的运营管理平台
 - [desktop](https://github.com/3TDL/desktop) — 统一桌面客户端「3TDL」
 
+命名说明：官网主推 Lattice（晶格）。Minerva / 知了是 Lattice 的另一套前端品牌皮，后端能力与 Lattice 一致。
+
 ---
 
 ## English
 
 # LATTICE
 
-**LATTICE is the intelligent work platform for an intelligent organization.** It connects an enterprise’s existing systems, data, knowledge, and business capabilities, so that both people and digital employees can work with the organization’s real resources.
+**LATTICE is the intelligent work platform for an intelligent organization:** it connects enterprise systems, data, knowledge, and business capabilities.
 
-This repository is a public introduction and documentation facade. It does **not** include commercial source code and does not provide source-based install or self-serve deployment packages.
+This repository is a public introduction and documentation facade. It does **not** include commercial source code and does not provide source-based install or self-serve deployment packages. This is not an open-source project.
 
-Together with [FORGE](https://github.com/3TDL/forge), it helps build an enterprise intelligent organization that can organize, manage, collaborate, and continuously get real work done. **FORGE manages the organization; LATTICE manages work capabilities.** The unified desktop client is in [desktop](https://github.com/3TDL/desktop).
+Together with [FORGE](https://github.com/3TDL/forge), it forms an enterprise intelligent organization. **FORGE runs the organization; LATTICE runs work capability.** One desktop client, “3TDL”, signs you into both; see [desktop](https://github.com/3TDL/desktop).
 
-Lattice is not a conventional OA suite, office package, or chat window. It does not replace systems such as ERP, MES, or OA. It connects those existing resources so that work can happen, be recorded, and be reused in the enterprise’s real environment.
+## What Lattice does
 
-**Work capabilities (overview)**
+The intelligent work platform for an intelligent organization: connect enterprise systems, data, knowledge, and business capabilities; support discussion, tasking, writing, delivery, routines, and briefs; material cabinets and scenario supply compound knowledge and skills; smart-factory benchmarking that ships — one integration, unified governance, shared by permission; private or on-premise deployable.
 
-- Connect existing systems and business capabilities, with permissioned access and confirmation for write actions.
-- Connect data and knowledge so that conclusions can be cited and traced, and so that discussions, documents, and deliveries can accumulate for later reuse.
-- Get real work done: a unified work entry point, conversations, writing, routines, analysis briefs, and delivery through channels such as email and enterprise collaboration tools.
-- Reuse proven ways of fetching data, analyzing, and completing work as scenarios and skills; in manufacturing contexts, this can also support smart-factory assessment work.
-- Where enabled, work capabilities can be invoked from portals, OA, or agents, rather than being locked to a single interface.
+Lattice is not conventional OA, and it is not another office suite or chat window. It does not replace ERP, MES, or OA. It connects those existing resources into work capability that can be understood, called, and verified.
 
-How the organization itself is built and operated—digital positions, digital employees, and digital teams—is the responsibility of [FORGE](https://github.com/3TDL/forge). Lattice provides the work capabilities those members use.
+How the organization itself is built and operated — digital positions, digital employees, and digital teams — is the responsibility of [FORGE](https://github.com/3TDL/forge). Lattice provides the work capability those members use.
 
-**Making a business system usable (ERP example)**
+## Capabilities
+
+- **Integrate once, share by permission.** Connect systems and approve capabilities once — tasking, skills, toolboxes, and scenarios reuse them across the organization.
+- **From answers to controlled work.** Authorized actions execute with audit trails; writes require human confirmation gates.
+- **Knowledge and scenarios compound.** Discussion, drafts, delivery, and sharing land in cabinets; scenario supply turns reviewed data semantics into reusable scenes and skills.
+- **Smart factory and industrial systems that ship.** Adapter packs and the connector center integrate MES, ERP, PLM, CRM, PLC, SCADA, IoT, LIMS, EMS, and other mainstream systems; scenarios, capabilities, data, and outcomes can be organized for benchmarking and filing drafts.
+
+Capability scope on the official site: Work portal · Analytics & briefs · Business systems · Enterprise materials · Delivery center · Discuss · Compose · Routines · Knowledge network · Groups · Job plaza · Scenario supply · Smart Factory · Connectors · Asset access · System governance.
+
+Unified auth and roles · write confirmation and full audit · metered energy center · private or dedicated deployment.
+
+## Making a business system usable (ERP example)
 
 Connecting an enterprise’s own business systems so they can be used in Lattice is a Lattice work capability; Forge does not connect the ERP. The official sequence is: **adapt → add as a system-wide shared service → publish capabilities → try it in Business Systems.** The steps below stop at “usable” and do not cover generating skill cards. They follow the *System Administrator Manual*, sections 2.7 and 5 (section 5.4 uses Odoo as the example), and the *Product Function Manual*, chapter 16. Other enterprise systems that provide OpenAPI follow the same order.
 
@@ -107,30 +100,24 @@ Connecting an enterprise’s own business systems so they can be used in Lattice
 
 Business Systems permission is on by default. Connector Center is for synchronizing enterprise file sources into the materials cabinet; it does not connect business APIs directly.
 
-**Built-in manufacturing system connections for experience**
+## Private deployment and source-code filing
 
-In an environment that has already been seeded for experience, major manufacturing systems are built in so that users can try working against realistic resource shapes. The names below come from the *Product Function Manual* (observed setup, service list, and Appendix D as of 1.61) and the manufacturing demo stack in the *System Initial Data Baseline*. They are demonstration systems and sample data, not a customer production environment, and they do not mean that vendor suites such as Yonyou, Kingdee, or SAP are built in.
+Private deployment is supported. The official website describes four delivery modes: public cloud with an enterprise Org-Key, hybrid dedicated host, full-stack dedicated hosting, and industrial on-premise / intranet. In a private deployment, business data can remain entirely in the customer’s own environment.
 
-- **Integrated ERP** (Odoo 19): CRM, sales, purchasing, inventory, manufacturing, PLM, maintenance, and quality
-- **MES** (OpenMES)
-- **PLC** (OpenPLC Runtime)
-- **SCADA** (FUXA)
-- **IOT** (ThingsBoard)
-- **RELIAFY reliability** (Reliafy)
-- **Maintenance** (Perdura)
-- **FMEA** (FMEA register)
-- **LIMS** (SENAITE)
-- **Energy management EMS** (OpenEMS Edge)
+Source-code filing may be arranged as agreed for private-deployment customers, to help protect customer security. **Source-code filing is not open source**, and commercial source code is not placed on public GitHub. This repository is an introduction and documentation facade and does **not** include commercial source code.
 
-In **Business Systems**, create a session, select the relevant system, and query; write capabilities require confirmation before they run.
+## Get started
 
-**Private deployment and source-code filing**
+- Official site: [https://www.3tdl.cn/en/products/#lattice](https://www.3tdl.cn/en/products/#lattice) (Chinese: [https://www.3tdl.cn/products/#lattice](https://www.3tdl.cn/products/#lattice))
+- Workbench: [https://lattice.3tdl.top](https://lattice.3tdl.top) (self-serve, no form)
+- Desktop client “3TDL”: one sign-in for Lattice and Forge. Current version **1.0.13** (macOS Apple silicon `.dmg`, Windows x64 portable `.exe`). Download from [GitHub Release v1.0.13](https://github.com/3TDL/desktop/releases/tag/v1.0.13) or the official source [https://dl.3tdl.top](https://dl.3tdl.top). After install, auto-update still uses `https://dl.3tdl.top`. Current builds are not yet signed or notarized. See [desktop](https://github.com/3TDL/desktop).
+- Contact: the [contact page](https://www.3tdl.cn/en/contact/); WeChat `T3DLVision`
 
-Private deployment is supported to help protect customer security. Product materials and the official website describe delivery modes including public cloud, hybrid dedicated business hosts, fully isolated managed stacks, and on-premises / industrial-intranet private deployment; in a private deployment, business data can remain entirely in the customer’s own environment. Source-code filing may be arranged as agreed for private-deployment customers. Source-code filing is not open source, and commercial source code is not placed on public GitHub. This repository is an introduction and documentation facade and does **not** include commercial source code.
+For private deployment, source-code filing, or business inquiries, use the official site or WeChat.
 
-**Get started**
+## Related repositories
 
-- Website: [https://www.3tdl.cn/](https://www.3tdl.cn/)
-- Workbench: [https://lattice.3tdl.top](https://lattice.3tdl.top)
-- Desktop client “3TDL”: one sign-in for Lattice and Forge. Download the `.dmg` or `.exe` from [GitHub Releases](https://github.com/3TDL/desktop/releases), the [website](https://www.3tdl.cn/), or [https://dl.3tdl.top](https://dl.3tdl.top) (current version 1.0.13; macOS Apple silicon and Windows x64). Automatic updates still come from `https://dl.3tdl.top`, not from GitHub Releases. Public distribution requires code signing and macOS notarization; if signing is not yet complete, the first launch may be blocked by the system. Follow the website or Release notes at the time. See [desktop](https://github.com/3TDL/desktop).
-- WeChat: `T3DLVision`
+- [FORGE](https://github.com/3TDL/forge) — the operating platform for an intelligent organization
+- [desktop](https://github.com/3TDL/desktop) — the unified desktop client “3TDL”
+
+Naming note: this site and these repositories lead with Lattice. Minerva / ZhiLiao is another frontend brand skin of Lattice with the same backend capabilities.
